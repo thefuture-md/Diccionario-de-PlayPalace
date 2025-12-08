@@ -8,5 +8,64 @@ There are 	Hay	0	2
 online	en línea	0	2
 users	usuarios	0	0
 Confirm logout	Confirmar cierre de sesión	0	2
-Yes	Si	0	2
-The server 	El servidor	0	2
+Yes	Si	0	0
+Card Games	Juegos de cartas	0	2
+titles	títulos	0	2
+3 Card Poker	Póquer de 3 cartas	0	2
+Username	Nombre de usuario	0	2
+Password	Contraseña	0	2
+Login	Iniciar sesión	0	2
+Connected to server version 	Conectado a la versión del servidor	0	0
+#Edité esto para que realmente no cause problemas
+says globally	dijo globalmente	0	2
+History	Historial	0	2
+all	todo	0	2
+activity	actividad	0	2
+misc	varios	0	2
+Mile By Mile	Milla por milla	0	2
+Scopa	Escoba	0	2
+and	y	0	2
+Dice Games	Juegos de dados	0	2
+#No encontré un mejor nombre para esto. La traducción literal no me gustó.
+Toss Up	Lanzamiento Arriesgado	0	2
+Create New Table	Crear Nueva mesa	0	2
+joined the table	se unió a la mesa	0	2
+That action is only available in the lobby	Esta acción solo está disponible en el lobby	0	2
+Created table	Mesa creada	0	0
+for	para	0	2
+Starting	Iniciando	0	2
+turn	turno	0	2
+It's	Es	0	2
+#Pienso que queda mejor así
+Current Scores	Puntuación actual	0	2
+points	puntos	0	2
+Closed	Cerrado	0	2
+Roll	Tirar	0	2
+#No conozco una forma para que quede bien del todo.
+dice	dados	0	2
+rolls	tiró	0	2
+Single	Individual	0	2
+You	Tu	0	2
+take	Tomas	0	2
+takes	tomó	0	2
+Double triplets	Doble trío	0	2
+Hot	calientes	0	0
+#Queda mejor.
+Bank	Asegurar	0	2
+banks	aseguró	0	2
+of	de	0	2
+#Los leo, si les gusta queda así.
+loses	perdió	0	2
+Three	Tres	0	2
+#No puedo hacer milagros, por lo que si alguien en el chat le dice a alguien que se muera, le dirá dado.
+die	dado	0	2
+#Queda mejor.
+wins	Ganó	0	2
+with	con	0	2
+tables	mesas	0	2
+The server version is	La versión del servidor es	0	2
+uptime	tiempo de actividad	0	2
+day	día	0	2
+hour	hora	0	2
+second	segundo	0	2
+minute	minuto	0	2
